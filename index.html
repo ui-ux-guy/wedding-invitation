@@ -3,47 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Eleanor &amp; James – Wedding Invitation</title>
+<title>Dianielle &amp; Lenard – Wedding Invitation</title>
+<script>document.documentElement.className += ' js';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<div id="progress" aria-hidden="true"></div>
+
+<nav id="nav" aria-label="Sections">
+  <a href="#story">Story</a>
+  <a href="#ceremony">Ceremony</a>
+  <a href="#reception">Reception</a>
+  <a href="#timeline">Timeline</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#dresscode">Dress code</a>
+  <a href="#rsvp" class="cta">RSVP</a>
+</nav>
+
+<a href="#top" id="toTop" aria-label="Back to top">↑</a>
+<div id="toast" role="status"></div>
+
 <!-- 1. Hero / Intro -->
-<header class="hero">
+<header class="hero" id="top">
+  <div class="petals" id="petals-hero" aria-hidden="true"></div>
   <div class="hero-inner">
     <p class="lead">TOGETHER WITH THEIR FAMILIES</p>
-    <h1>Eleanor <em>and</em> James</h1>
+    <h1>Dianielle <em>and</em> Lenard</h1>
     <div class="divider"></div>
-    <p class="date">Saturday, 12 June 2027</p>
-    <p class="place">Villa Alba Gardens, Tagaytay</p>
+    <p class="date">Friday, 1 January 2027</p>
+    <p class="place">Navotas City</p>
     <a class="btn" href="#rsvp">RSVP</a>
   </div>
+  <a class="cue" href="#countdown" aria-label="Scroll down"><i></i></a>
 </header>
 
 <!-- 2. Wedding Countdown -->
 <section class="dark" id="countdown">
-  <div class="wrap">
-    <h2>Counting the days</h2>
+  <div class="wrap reveal">
+    <h2 id="cd-title">Counting the days</h2>
     <div class="divider"></div>
     <div class="count">
       <div><b id="d">–</b><span>days</span></div>
       <div><b id="h">–</b><span>hours</span></div>
       <div><b id="m">–</b><span>minutes</span></div>
+      <div><b id="s">–</b><span>seconds</span></div>
     </div>
+    <button class="btn light" id="addcal" type="button">Add to calendar</button>
   </div>
 </section>
 
 <!-- 3. Our Story -->
 <section id="story">
   <div class="wide split">
-    <div class="ph" style="aspect-ratio:4/5">Photo 1</div>
-    <div class="text">
+    <div class="ph reveal" style="aspect-ratio:4/5">Photo 1</div>
+    <div class="text reveal" style="--d:1">
       <h2>Our story</h2>
       <div class="divider left"></div>
       <p>We met on a rainy Tuesday in a small bookshop, both reaching for the same worn copy of a favourite novel. One coffee became many, and many became years.</p>
-      <p>On a quiet evening last spring, James asked a question and Eleanor said yes before he could finish it. Now we’d love for you to be there as we say our vows.</p>
+      <p>On a quiet evening last year, Lenard asked a question and Dianielle said yes before he could finish it. Now we’d love for you to be there as we say our vows.</p>
     </div>
   </div>
 </section>
@@ -51,29 +71,35 @@
 <!-- 4. Wedding Ceremony -->
 <section class="pink" id="ceremony">
   <div class="wide split">
-    <div class="text">
+    <div class="text reveal">
       <h2>Wedding ceremony</h2>
       <div class="divider left"></div>
-      <p class="big">Saturday, 12 June 2027<br>4:00 pm</p>
-      <p><strong>Villa Alba Gardens, Acacia Lawn</strong><br>Aguinaldo Highway, Tagaytay, Cavite</p>
+      <p class="big">Friday, 1 January 2027<br>4:00 pm</p>
+      <p><strong>Diocesan Shrine and Parish of San Jose de Navotas</strong><br>San Jose, Navotas City</p>
       <p class="muted">Guests are kindly asked to be seated by 3:45 pm.</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Tagaytay+Cavite" target="_blank" rel="noopener">Get directions</a>
+      <div class="actions">
+        <a class="btn" href="https://www.google.com/maps/place/Diocesan+Shrine+and+Parish+of+San+Jose+de+Navotas+-+San+Jose,+Navotas+City+(Diocese+of+Kalookan)/@14.662825,120.9447256,17z/data=!3m1!4b1!4m6!3m5!1s0x3397b45680fb3587:0xb82518d47861ffb8!8m2!3d14.662825!4d120.9447256!16s%2Fg%2F11c3v0kw9f?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Get directions</a>
+        <button class="btn ghost" type="button" data-copy="Diocesan Shrine and Parish of San Jose de Navotas, San Jose, Navotas City">Copy address</button>
+      </div>
     </div>
-    <div class="ph" style="aspect-ratio:4/5">Photo 2</div>
+    <div class="ph reveal" style="aspect-ratio:4/5;--d:1">Photo 2</div>
   </div>
 </section>
 
 <!-- 5. Reception Venue -->
 <section id="reception">
-  <div class="wide split rev">
-    <div class="ph" style="aspect-ratio:4/5">Photo 3</div>
-    <div class="text">
+  <div class="wide split">
+    <div class="ph reveal" style="aspect-ratio:4/5">Photo 3</div>
+    <div class="text reveal" style="--d:1">
       <h2>Reception venue</h2>
       <div class="divider left"></div>
-      <p class="big">Saturday, 12 June 2027<br>5:30 pm</p>
-      <p><strong>Villa Alba Gardens, Garden Pavilion</strong><br>Aguinaldo Highway, Tagaytay, Cavite</p>
-      <p class="muted">Dinner, toasts and dancing. Free parking on site, with shuttles to nearby hotels after the reception.</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Tagaytay+Cavite" target="_blank" rel="noopener">Get directions</a>
+      <p class="big">Friday, 1 January 2027<br>5:30 pm</p>
+      <p><strong>Villas at Casadea</strong><br>Navotas City</p>
+      <p class="muted">Dinner, toasts and dancing to follow the ceremony.</p>
+      <div class="actions">
+        <a class="btn" href="https://www.google.com/maps/place/Villas+at+Casadea/@14.6648151,120.9393616,17z/data=!3m1!4b1!4m6!3m5!1s0x3397b548b123a7d1:0x23b0d2b827f8a670!8m2!3d14.6648151!4d120.9393616!16s%2Fg%2F11s57btkn8?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Get directions</a>
+        <button class="btn ghost" type="button" data-copy="Villas at Casadea, Navotas City">Copy address</button>
+      </div>
     </div>
   </div>
 </section>
@@ -81,14 +107,17 @@
 <!-- 6. Wedding Day Timeline -->
 <section class="dark" id="timeline">
   <div class="wrap">
-    <h2>Wedding day timeline</h2>
-    <div class="divider"></div>
+    <div class="reveal">
+      <h2>Wedding day timeline</h2>
+      <div class="divider"></div>
+    </div>
     <ul class="times">
-      <li><time>3:30 pm</time><div><strong>Guests arrive</strong><span>Welcome drinks on the terrace</span></div></li>
-      <li><time>4:00 pm</time><div><strong>Ceremony</strong><span>Under the old acacia tree</span></div></li>
-      <li><time>5:00 pm</time><div><strong>Cocktail hour</strong><span>Music and photographs in the garden</span></div></li>
-      <li><time>5:30 pm</time><div><strong>Dinner and toasts</strong><span>The garden pavilion</span></div></li>
-      <li><time>8:00 pm</time><div><strong>Dancing</strong><span>Until the lanterns burn low</span></div></li>
+      <li class="reveal" style="--d:0"><time>--:--</time><div><strong>Timeline 1</strong></div></li>
+      <li class="reveal" style="--d:1"><time>--:--</time><div><strong>Timeline 2</strong></div></li>
+      <li class="reveal" style="--d:2"><time>--:--</time><div><strong>Timeline 3</strong></div></li>
+      <li class="reveal" style="--d:3"><time>--:--</time><div><strong>Timeline 4</strong></div></li>
+      <li class="reveal" style="--d:4"><time>--:--</time><div><strong>Timeline 5</strong></div></li>
+      <li class="reveal" style="--d:5"><time>--:--</time><div><strong>Timeline 6</strong></div></li>
     </ul>
   </div>
 </section>
@@ -96,41 +125,44 @@
 <!-- 7. Couple's Gallery -->
 <section id="gallery">
   <div class="wide">
-    <h2>Our gallery</h2>
-    <div class="divider"></div>
+    <div class="reveal">
+      <h2>Our gallery</h2>
+      <div class="divider"></div>
+      <p class="muted">Tap a photo to view it larger.</p>
+    </div>
     <div class="grid">
-      <div class="ph">Photo 4</div>
-      <div class="ph">Photo 5</div>
-      <div class="ph">Photo 6</div>
-      <div class="ph">Photo 7</div>
-      <div class="ph">Photo 8</div>
-      <div class="ph">Photo 9</div>
+      <div class="ph zoom reveal" style="--d:0" tabindex="0" role="button">Photo 4</div>
+      <div class="ph zoom reveal" style="--d:1" tabindex="0" role="button">Photo 5</div>
+      <div class="ph zoom reveal" style="--d:2" tabindex="0" role="button">Photo 6</div>
+      <div class="ph zoom reveal" style="--d:0" tabindex="0" role="button">Photo 7</div>
+      <div class="ph zoom reveal" style="--d:1" tabindex="0" role="button">Photo 8</div>
+      <div class="ph zoom reveal" style="--d:2" tabindex="0" role="button">Photo 9</div>
     </div>
   </div>
 </section>
 
 <!-- 8. Dress Code -->
 <section class="pink" id="dresscode">
-  <div class="wrap">
+  <div class="wrap reveal">
     <h2>Dress code</h2>
     <div class="divider"></div>
-    <p>Garden formal. Think soft, elegant and ready for the lawn.</p>
+    <p>Formal attire. Think soft, elegant and ready to celebrate.</p>
     <div class="swatches">
-      <div><i style="background:#f1cfd5"></i><span>Blush</span></div>
-      <div><i style="background:#b08d3c"></i><span>Gold</span></div>
-      <div><i style="background:#141414"></i><span>Black</span></div>
-      <div><i style="background:#ffffff;border:1px solid #d9b9bf"></i><span>White</span></div>
+      <div><i></i><span>Color 1</span></div>
+      <div><i></i><span>Color 2</span></div>
+      <div><i></i><span>Color 3</span></div>
+      <div><i></i><span>Color 4</span></div>
     </div>
-    <p class="muted">Ladies, we suggest block heels or flats for the grass. We kindly ask guests to leave white to the bride.</p>
+    <p class="muted">Ladies: gowns or elegant dresses. Gentlemen: barong or suit.</p>
   </div>
 </section>
 
 <!-- 9. RSVP -->
 <section id="rsvp">
-  <div class="wrap">
+  <div class="wrap reveal">
     <h2>Will you join us?</h2>
     <div class="divider"></div>
-    <p class="muted">Please reply by 12 April 2027.</p>
+    <p class="muted">Please reply by 15 December 2026.</p>
     <form id="rsvp-form">
       <label for="name">Full name</label>
       <input type="text" id="name" required autocomplete="name">
@@ -141,13 +173,16 @@
         <label><input type="radio" name="att" value="yes" checked><span>Joyfully accepts</span></label>
         <label><input type="radio" name="att" value="no"><span>Regretfully declines</span></label>
       </div>
-      <label for="guests">Number of guests</label>
-      <select id="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+      <div class="fold" id="fold"><div>
+        <label for="guests">Number of guests</label>
+        <select id="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+      </div></div>
       <label for="note">Dietary needs or a message</label>
       <textarea id="note" rows="3"></textarea>
-      <div class="send"><button class="btn solid" type="submit">Send reply</button></div>
+      <div class="send"><button class="btn solid" id="send" type="submit">Send reply</button></div>
     </form>
     <div class="thanks" id="thanks" role="status">
+      <svg class="check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 14-16"/></svg>
       <h3>Thank you</h3>
       <p class="muted" id="thanks-msg"></p>
     </div>
@@ -156,14 +191,23 @@
 
 <!-- 10. Contact & Footer -->
 <footer class="dark" id="contact">
-  <div class="wrap">
+  <div class="petals" id="petals-foot" aria-hidden="true"></div>
+  <div class="wrap reveal">
     <h2>Questions?</h2>
     <div class="divider"></div>
-    <p>Eleanor: +63 900 000 0000<br>James: +63 900 000 0001<br>hello@eleanorandjames.com</p>
-    <p class="sign">Eleanor &amp; James</p>
-    <p class="small">12.06.2027 · Tagaytay</p>
+    <p>Dianielle: +63 900 000 0000<br>Lenard: +63 900 000 0001<br>your-email@example.com</p>
+    <p class="sign">Dianielle &amp; Lenard</p>
+    <p class="small">01.01.2027 · Navotas City</p>
   </div>
 </footer>
+
+<!-- Gallery viewer -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" type="button" aria-label="Close">×</button>
+  <button class="nv prev" type="button" aria-label="Previous photo">‹</button>
+  <div class="lb-body"></div>
+  <button class="nv next" type="button" aria-label="Next photo">›</button>
+</div>
 
 <script src="script.js"></script>
 </body>
