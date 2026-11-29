@@ -183,6 +183,8 @@
     var line = window.innerHeight * 0.4, current = -1;
 
     secs.forEach(function (s, i) {
+      if (!s) return;
+
       var r = s.getBoundingClientRect();
 
       if (r.top <= line && r.bottom > line) {
@@ -273,6 +275,9 @@
   var thanks = $('thanks');
   var send = $('send');
 
+  // Google Apps Script Web App URL
+  var RSVP_URL = 'https://script.google.com/macros/s/AKfycbxMy6BwAq71pORggn035JS-PbW6zh0lHdKeIkwdARyq7TQDWeobjUObwomHkuRI0KdI_Q/exec';
+
   // Show thank-you message after submission
   function show(att, name) {
     form.style.display = 'none';
@@ -283,38 +288,36 @@
       : name + ', we’ll miss you and are grateful for your love.';
   }
 
-  // Restore previously saved RSVP on this browser
-  try {
-    var saved = JSON.parse(localStorage.getItem('rsvp') || 'null');
-
-    if (saved) {
-      show(saved.att, saved.name);
-    }
-  } catch (e) {}
-
-
-  // Submit RSVP
+  // Submit RSVP to Google Sheets
   form.addEventListener('submit', function (e) {
     e.preventDefault();
 
     var data = {
       name: $('name').value.trim(),
       email: $('email').value.trim(),
-      att: form.att.value,
-      note: $('note').value.trim()
+      attendance: form.att.value,
+      message: $('note').value.trim()
     };
 
     send.disabled = true;
     send.textContent = 'Sending…';
 
-    setTimeout(function () {
-      try {
-        localStorage.setItem('rsvp', JSON.stringify(data));
-      } catch (err) {}
-
-      show(data.att, data.name.split(' ')[0]);
-
-    }, 700);
+    fetch(RSVP_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: {
+        'Content-Type': 'text/plain;charset=utf-8'
+      },
+      body: JSON.stringify(data)
+    })
+    .then(function () {
+      show(data.attendance, data.name.split(' ')[0]);
+    })
+    .catch(function () {
+      say('Unable to send RSVP. Please try again.');
+      send.disabled = false;
+      send.textContent = 'Submit RSVP';
+    });
   });
 
 })();
