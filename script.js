@@ -1,4 +1,3 @@
-
 (function () {
   function $(id) { return document.getElementById(id); }
   function rand(a, b) { return Math.round(a + Math.random() * (b - a)); }
@@ -30,8 +29,8 @@
   sakura($('petals-foot'), 9);
 
 
-  // Countdown (month is 0-based: 0 = January)
-  var target = new Date(2027, 0, 1, 16, 0, 0).getTime();
+  // Countdown to January 7, 2027, 2:30 pm (month is 0-based: 0 = January)
+  var target = new Date(2027, 0, 7, 14, 30, 0).getTime();
 
   function setNum(el, val) {
     val = String(val);
@@ -74,17 +73,17 @@
   }
 
 
-  // Add to calendar
+  // Add to calendar (Philippine time)
   $('addcal').addEventListener('click', function () {
     var ics = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
       'PRODID:-//Wedding//EN',
       'BEGIN:VEVENT',
-      'UID:wedding-20270101@dianielle-lenard',
+      'UID:wedding-20270107@dianielle-lenard',
       'DTSTAMP:20261128T000000Z',
-      'DTSTART:20270101T160000',
-      'DTEND:20270101T230000',
+      'DTSTART;TZID=Asia/Manila:20270107T143000',
+      'DTEND;TZID=Asia/Manila:20270107T200000',
       'SUMMARY:Dianielle & Lenard’s Wedding',
       'LOCATION:Diocesan Shrine and Parish of San Jose de Navotas\\, Navotas City',
       'END:VEVENT',

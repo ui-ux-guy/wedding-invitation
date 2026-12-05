@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,7 +6,7 @@
 <title>Dianielle &amp; Lenard – Wedding Invitation</title>
 <script>document.documentElement.className += ' js';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -61,7 +60,7 @@
 <!-- 3. Our Story -->
 <section id="story">
   <div class="wide split">
-    <div class="ph reveal" style="aspect-ratio:4/5"><img src="images/Wedding Story Picture.png"></div>
+    <div class="ph reveal" style="aspect-ratio:4/5"><img src="images/stroy-pic.jpg"></div>
     <div class="text reveal" style="--d:1">
       <h2>Our story</h2>
       <div class="divider left"></div>
@@ -92,7 +91,7 @@
 <!-- 5. Reception Venue -->
 <section id="reception">
   <div class="wide split">
-    <div class="ph reveal" style="aspect-ratio:4/5"><img src="images/Venue Wedding Pic.jpg"></div>
+    <div class="ph reveal" style="aspect-ratio:4/5"><img src="images/Venue Wedding Pic 2.jpg.png"></div>
     <div class="text reveal" style="--d:1">
       <h2>Reception venue</h2>
       <div class="divider left"></div>
@@ -115,12 +114,56 @@
       <div class="divider"></div>
     </div>
     <ul class="times">
-      <li class="reveal" style="--d:0"><time>--:--</time><div><strong>Timeline 1</strong></div></li>
-      <li class="reveal" style="--d:1"><time>--:--</time><div><strong>Timeline 2</strong></div></li>
-      <li class="reveal" style="--d:2"><time>--:--</time><div><strong>Timeline 3</strong></div></li>
-      <li class="reveal" style="--d:3"><time>--:--</time><div><strong>Timeline 4</strong></div></li>
-      <li class="reveal" style="--d:4"><time>--:--</time><div><strong>Timeline 5</strong></div></li>
-      <li class="reveal" style="--d:5"><time>--:--</time><div><strong>Timeline 6</strong></div></li>
+      <li class="reveal hl" style="--d:0">
+        <time>2:15 pm</time>
+        <div><strong>Pull-out going to the Church</strong></div>
+      </li>
+      <li class="reveal" style="--d:1">
+        <time>2:30 pm</time>
+        <div>
+          <strong>Assembly time at the Church</strong>
+          <ul class="sub">
+            <li>Lining up</li>
+            <li>Guests and entourage assistance</li>
+          </ul>
+        </div>
+      </li>
+      <li class="reveal" style="--d:2">
+        <time>2:45 pm</time>
+        <div><strong>Entourage Walk</strong></div>
+      </li>
+      <li class="reveal hl" style="--d:3">
+        <time>3:00 pm</time>
+        <div><strong>Ceremony Proper</strong></div>
+      </li>
+      <li class="reveal" style="--d:4">
+        <time>3:45 pm</time>
+        <div><strong>Picture taking and post-nup</strong></div>
+      </li>
+      <li class="reveal" style="--d:5">
+        <time>4:30 pm</time>
+        <div>
+          <strong>Cocktail hour</strong>
+          <ul class="sub">
+            <li>Grazing</li>
+            <li>Activities</li>
+            <li>Empty hall</li>
+            <li>Couple for the make-up retouch and early dinner</li>
+          </ul>
+        </div>
+      </li>
+      <li class="reveal hl" style="--d:6">
+        <time>5:30 pm</time>
+        <div><strong>Start of the wedding reception program</strong></div>
+      </li>
+      <li class="reveal hl" style="--d:7">
+        <time>6:15 pm</time>
+        <div><strong>Dinner</strong></div>
+      </li>
+      <li class="reveal" style="--d:8">
+        <time>8:00 pm</time>
+        <div><strong>End of program / after party</strong></div>
+      </li>
     </ul>
   </div>
 </section>
@@ -149,16 +192,40 @@
   <div class="wrap reveal">
     <h2>Dress code</h2>
     <div class="divider"></div>
-    <p>Formal attire. Think soft, elegant and ready to celebrate.</p>
+
+    <p class="dress-bar">Formal attire. Think soft, elegant and ready to celebrate.</p>
 
     <div class="swatches">
-      <div><i style="background:#800020"></i></div>
-      <div><i style="background:#bc6e74"></i></div>
-      <div><i style="background:#E3BC9A"></i></div>
-      <div><i style="background:#d29e34"></i></div>
+      <div>
+        <i style="background:#800020"></i>
+        <strong>Burgundy</strong>
+        <span>Main accent color</span>
+      </div>
+      <div>
+        <i style="background:#bc6e74"></i>
+        <strong>Dusty Rose</strong>
+        <span>Soft and romantic</span>
+      </div>
+      <div>
+        <i style="background:#E3BC9A"></i>
+        <strong>Champagne</strong>
+        <span>Elegant and timeless</span>
+      </div>
+      <div>
+        <i style="background:#d29e34"></i>
+        <strong>Gold</strong>
+        <span>Subtle finishing touch</span>
+      </div>
     </div>
 
-    <p class="muted">Ladies: gowns or elegant dresses. Gentlemen: suit.</p>
+    <p class="dress-bar">Ladies: Gowns or elegant dresses. Gentlemen: Suits or Barong Tagalog.</p>
+
+    <div class="dress-card">
+      <h3 class="dress-sub">Principal Sponsors</h3>
+      <p class="dress-line"><strong>Godmothers (Ninangs):</strong> Elegant gowns or Filipiniana</p>
+      <p class="dress-line"><strong>Godfathers (Ninongs):</strong> Barong Tagalog or formal suits</p>
+      <p class="dress-note">Kindly complement our wedding color palette.</p>
+    </div>
   </div>
 </section>
 
@@ -189,7 +256,7 @@
 
       <div class="party-card reveal">
         <h3>Officiating Father</h3>
-        <p>FATHER SILVERIO MUTIA</p>
+        <p>Father Silverio Mutia</p>
       </div>
 
       <div class="party-card reveal">
@@ -225,7 +292,7 @@
         <h3>To Carry Our Symbols of Love and Sweetened Our Journey</h3>
         <p>Prince Eugar Uriza <span class="party-item">(Coin Bearer)</span></p>
         <p>Athena Andrea Enriquez <span class="party-item">(Bible Bearer)</span></p>
-        <p>YUAN KENDRICK C. DE GUZMAN <span class="party-item">(RING BEARER)</span></p>
+        <p>Yuan Kendrick C. De Guzman <span class="party-item">(Ring Bearer)</span></p>
       </div>
 
       <div class="party-card reveal">
@@ -249,12 +316,12 @@
         <p>Ms. Mary Joy Tulayba</p>
         <p>Ms. Nanette Tulayba</p>
         <p>Ms. Kim Buzeta</p>
-        <p>Angelica Tan</p>
+        <p>Ms. Angelica Tan</p>
         <p>Ms. Marinel Valenzuela</p>
         <p>Ms. Andrea Alejandrino</p>
         <p>Ms. Shena Mae Melendrez</p>
         <p>Ms. Cheska Mae Tulaylay</p>
-        <p>Ms. Patricia Mae Gailo</p>
+        <p>Ms. Sarah Borja</p>
         <p>Ms. Kimberly Anz Tulayba</p>
       </div>
 
@@ -270,12 +337,13 @@
         <p>Mr. Michael Bentir</p>
         <p>Mr. Derick Gonzales</p>
         <p>Mr. Nornes Sigua</p>
-        <p>Ian Jerrick De Guzman</p>
-        <p>Lloyd Ladica</p>
+        <p>Mr. Ian Jerrick De Guzman</p>
+        <p>Mr. Lloyd Ladica</p>
       </div>
 
+      <!-- Godmothers -->
       <div class="party-card reveal">
-        <h3>Life God Parents</h3>
+        <h3>Godmothers (Ninangs)</h3>
         <p class="party-description">To stand as witness to our vows and to guide us as we continue our new chapter in life.</p>
         <p>Mrs. Vergie Caro</p>
         <p>Mrs. Zeny Gundran</p>
@@ -286,8 +354,14 @@
         <p>Mrs. Cha Roxas</p>
         <p>Mrs. Lisa Dela Cruz</p>
         <p>Mrs. Josephine Hermoso</p>
-        <p>Mrs. Dina Castro</p>
-        <p>Mrs. Lanie Brillante</p>
+        <p>Mrs. Ruth Raborar</p>
+        <p>Mrs. Melanie Manlapaz</p>
+      </div>
+
+      <!-- Godfathers -->
+      <div class="party-card reveal">
+        <h3>Godfathers (Ninongs)</h3>
+        <p class="party-description">To stand as witness to our vows and to guide us as we continue our new chapter in life.</p>
         <p>Mr. Valeriano Jr. Caro</p>
         <p>Mr. Andres Tulayba</p>
         <p>Mr. Arnel Gailo</p>
@@ -297,7 +371,6 @@
         <p>Mr. Josemarie Tulayba</p>
         <p>Mr. Elmer Dela Cruz</p>
         <p>Mr. Rejard Marfe</p>
-        <p>Joey Castro</p>
         <p>Villamor Gonzales</p>
       </div>
 
@@ -340,7 +413,7 @@
   <div class="wrap reveal">
     <h2>Will you join us?</h2>
     <div class="divider"></div>
-    <p class="muted">Please reply by January 1, 2027.</p>
+    <p class="muted rsvp-note">Please RSVP by December 20, 2026.</p>
 
     <form id="rsvp-form">
 
